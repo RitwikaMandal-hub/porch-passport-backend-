@@ -1,0 +1,12 @@
+[
+  {"id":1,"name":"Ravi K.","region":"Jaipur, India","bio":"Third-generation potter offering hands-on studio sessions.","verified":true},
+  {"id":2,"name":"Ingrid S.","region":"Lofoten, Norway","bio":"Lifelong fisherman sharing the Arctic waters after dark.","verified":true},
+  {"id":3,"name":"Nino B.","region":"Tbilisi, Georgia","bio":"Runs a family supra table for curious travelers.","verified":true},
+  {"id":4,"name":"Amara O.","region":"Arusha, Tanzania","bio":"Guides village walks and coffee-farm mornings.","verified":true},
+  {"id":5,"name":"Elena M.","region":"Cusco, Peru","bio":"Weaver and trekking guide across the Andes.","verified":true},
+  {"id":6,"name":"Youssef A.","region":"Marrakech, Morocco","bio":"Spice merchant's son, runs market walks and home cooking classes.","verified":true},
+  {"id":7,"name":"Aiko N.","region":"Kyoto, Japan","bio":"Trained tea master hosting small dawn ceremonies.","verified":true},
+  {"id":8,"name":"Rosa L.","region":"Oaxaca, Mexico","bio":"Runs her family's agave farm and a mountain coffee plot in Guatemala.","verified":true},
+  {"id":9,"name":"Anja K.","region":"Bled, Slovenia","bio":"Third-generation beekeeper in the Julian Alps foothills.","verified":true},
+  {"id":10,"name":"Linh T.","region":"Hoi An, Vietnam","bio":"Lantern maker teaching the craft passed down from her grandmother.","verified":true}
+]

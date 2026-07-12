@@ -1,0 +1,18 @@
+[
+  {"id":1,"title":"Sunrise pottery session, Jaipur","region":"South & Southeast Asia","tags":["craft","local family"],"price":38,"hostId":1},
+  {"id":2,"title":"Night fishing with a Lofoten fisherman","region":"Nordic & Baltic","tags":["outdoors","food"],"price":95,"hostId":2},
+  {"id":3,"title":"Home-cooked supra feast, Tbilisi","region":"Southern Europe","tags":["food","family"],"price":44,"hostId":3},
+  {"id":4,"title":"Maasai village walk & storytelling","region":"East Africa","tags":["culture","walking"],"price":52,"hostId":4},
+  {"id":5,"title":"Weaving with Andean textile artisans","region":"Andes & South America","tags":["craft","mountains"],"price":41,"hostId":5},
+  {"id":6,"title":"Backstreet dumpling crawl, Chiang Mai","region":"South & Southeast Asia","tags":["food","walking"],"price":29,"hostId":1},
+  {"id":7,"title":"Sailing the Cyclades at dusk","region":"Southern Europe","tags":["outdoors","sea"],"price":110,"hostId":3},
+  {"id":8,"title":"Coffee harvest & roasting, Kilimanjaro foothills","region":"East Africa","tags":["food","farm"],"price":33,"hostId":4},
+  {"id":9,"title":"Glacier trek with a local guide, Patagonia","region":"Andes & South America","tags":["outdoors","mountains"],"price":128,"hostId":5},
+  {"id":10,"title":"Midnight sun kayaking, Bergen fjords","region":"Nordic & Baltic","tags":["outdoors","sea"],"price":87,"hostId":2},
+  {"id":11,"title":"Spice market crawl & tagine class, Marrakech","region":"North Africa","tags":["food","craft"],"price":46,"hostId":6},
+  {"id":12,"title":"Dawn tea ceremony with a Kyoto tea master","region":"East Asia","tags":["culture","craft"],"price":68,"hostId":7},
+  {"id":13,"title":"Mezcal tasting on an Oaxacan agave farm","region":"Andes & South America","tags":["food","farm"],"price":57,"hostId":8},
+  {"id":14,"title":"Beekeeping in the Julian Alps","region":"Central Europe","tags":["outdoors","farm"],"price":39,"hostId":9},
+  {"id":15,"title":"Lantern-making workshop, Hoi An old town","region":"East Asia","tags":["craft","walking"],"price":31,"hostId":10},
+  {"id":16,"title":"Sunrise coffee cupping, Antigua","region":"Andes & South America","tags":["food","mountains"],"price":35,"hostId":8}
+]
